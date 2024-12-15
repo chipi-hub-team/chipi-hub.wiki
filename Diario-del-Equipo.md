@@ -35,15 +35,15 @@ El propósito de esta página es mostrar en un vistazo rápido información bás
 * Asistentes: Daniel Benito, Miguel Hernández, Gonzalo Navas, Javier Ramírez, Jesús Salas
 *  Acuerdos tomados:
   * Acuerdo 2024-01-01: Realizaicón de la elección de los WI a desarrollar, siendo estos los siguientes:
-      * WI dificiles:
+      * **WI dificiles**:
         * Introduccón de fakenodo
         * Implementar Stagging area
 
-      * WI medios:
+      * **WI medios**:
         * Introducir rating a los datasets
         * Función de descargar datasets
 
-      * WI fáciles:
+      * **WI fáciles**:
         * Función para ver perfiles de otros usuarios
         * Iniciar sesion con validación de e-mail
 
@@ -57,31 +57,24 @@ Puede encontrarse información mas detallada sobre estos puntos en la sección *
 ## ACTA 2024-02
 * Asistentes: Daniel Benito, Miguel Hernández, Gonzalo Navas, Javier Ramírez, Jesús Salas
 * Acuerdos tomados:
-  * Acuerdo 2024-02-01: Actualización de los WI a desarrollar, debido a problemas de comunicación, no se comprendió la obligatoriedad del WI dificil "Introducción de Fakenodo", lo que obligó al equipo a elegir un nuevo WI dificil, quedando la selección actualizada de la siguiente forma:
-      * WI dificiles:
+  * Acuerdo 2024-02-01: Actualización de los WI a desarrollar, debido a problemas de comunicación, no se comprendió la obligatoriedad del WI dificil "Introducción de Fakenodo", lo que obligó al equipo a elegir un nuevo WI dificil, quedando estos de la siguiente forma:
+      * **WI dificiles**:
         * Introduccón de fakenodo
         * Implementar Stagging area
         * Introducir un editor de UVL
 
-      * WI medios:
-        * Introducir rating a los datasets
-        * Función de descargar datasets
-
-      * WI fáciles:
-        * Función para ver perfiles de otros usuarios
-        * Iniciar sesion con validación de e-mail
 
   * Acuerdo 2024-02-01: Asignación de los WI a realizar: Para la realización de los diferentes WI se establecieron 3 subequipos de 2 personas cada uno, para realizar cada WI mediante peer programing,la primera asignación quedó así:
-      * WI dificiles:
+      * **WI dificiles**:
         * Introduccón de fakenodo: MIguel Hernandez
         * Implementar Stagging area
         * Introducir un editor de UVL: Miguel Hernández, Gonzalo Navas
 
-      * WI medios:
+      * **WI medios**:
         * Introducir rating a los datasets
         * Función de descargar datasets
 
-      * WI fáciles:
+      * **WI fáciles**:
         * Función para ver perfiles de otros usuarios: Daniel Benito, Sergio Pons
         * Iniciar sesion con validación de e-mail: Javier Ramírez, Jesús Salas
 
