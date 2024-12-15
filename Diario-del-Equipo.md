@@ -1,5 +1,14 @@
 El propósito de esta página es mostrar en un vistazo rápido información básica de los integrates del equipo, así como las principales decisiones tomadas durante las reuniones acontecidas durante el desarrollo del proyecto para la asignatura.
 
+# Índice
+
+1. [Introducción](#introducción)
+2. [Miembros del Grupo](#miembros-del-grupo)
+3. [Resumen de Reuniones](#resumen-de-reuniones)
+4. [Actas de Reuniones](#actas-de-reuniones)
+   1. [ACTA 2024-01](#acta-2024-01)
+   2. [ACTA 2024-02](#acta-2024-02)
+
 # Chipi-hub
 (usar el nombra del proyecto siguiendo el patrón indicado)
 * grupo X (1, 2 o 3 según corresponda)
