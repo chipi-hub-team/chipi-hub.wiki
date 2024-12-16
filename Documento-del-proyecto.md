@@ -46,20 +46,21 @@ Toda esta informacion fue almacenada en el documento de Acta fundacional, que ta
 La elección final y actualizada puede verse aquí abajo:
 
   * **WI dificiles**:
-        * Introduccón de fakenodo: Característica obligatoria para todos los proyectos, permite simular la API de Zenodo con el fin de evitar que dicha API se vea colapsada a peticiones
+    * Introduccón de fakenodo: Característica obligatoria para todos los proyectos, permite simular la API de Zenodo con el fin de evitar que dicha API se vea colapsada a peticiones
 
-        * Implementar Stagging area: Esta funcionalidad tiene por objetivo establecer un paso previo a la publicación de los datatsets en zenodo, que permita al usuario comprobar o editar el dataset antes de publicarlo permanentemente. Esta funcionalidad va dirigida exclusivamente a la introducción de este nuevo flujo de trabajo, no a la posibilidad de editar datasets.
+    * Implementar Stagging area: Esta funcionalidad tiene por objetivo establecer un paso previo a la publicación de los datatsets en zenodo, que permita al usuario comprobar o editar el dataset antes de publicarlo permanentemente. Esta funcionalidad va dirigida exclusivamente a la introducción de este nuevo flujo de trabajo, no a la posibilidad de editar datasets.
 
-        * Introducir un editor de UVL: Se basa en la introducción de una herramienta dentro de la plataforma que permita editar los modelos de características de los datasets propios del usuario
+    * Introducir un editor de UVL: Se basa en la introducción de una herramienta dentro de la plataforma que permita editar los modelos de características de los datasets propios del usuario
 
-      * **WI medios**:
-        * Introducir rating a los datasets: Introducir una mecanica que permita a los usuarios realizar una valoración del dataset, en nuestro caso se optó por la introducción de la valoración mediante estrellas.
+   * **WI medios**:
+     * Introducir rating a los datasets: Introducir una mecanica que permita a los usuarios realizar una valoración del dataset, en nuestro caso se optó por la introducción de la valoración mediante estrellas.
 
-        * Función de descargar datasets: Esta funcionalidad pretende dar al usuario la oportunidad de descargar todos los datasets que hay subidos a la plataforma.
+     * Función de descargar datasets: Esta funcionalidad pretende dar al usuario la oportunidad de descargar todos los datasets que hay subidos a la plataforma.
 
-      * **WI fáciles**:
-        * Función para ver perfiles de otros usuarios: Esta funcionalidad, como indica su nombre, consiste en implementar una actualización del sistema en la que se permita acceder a los perfiles de otros usuarios
-        * Iniciar sesión con validación de e-mail: Consiste en la introducción de un mecanismo que permita al usuario validar su e-mail al iniciar sesión mediante el envió de un código a su correo electrónico
+   * **WI fáciles**:
+     * Función para ver perfiles de otros usuarios: Esta funcionalidad, como indica su nombre, consiste en implementar una actualización del sistema en la que se permita acceder a los perfiles de otros usuarios.
+
+     * Iniciar sesión con validación de e-mail: Consiste en la introducción de un mecanismo que permita al usuario validar su e-mail al iniciar sesión mediante el envió de un código a su correo electrónico
 
 Una vez con la elección realizada, se comenzó con la creación de una presentación que mostraría un prototipo de como dichas características funcionarían una vez implementadas en el sistema, dicha presentación se expuso a la profesora, quien dio el visto bueno a los planteamientos, lo que permitió el comienzo del desarrollo de las características.
 Una de las características del desarrollo de este proyecto fue la introducción de la metodología de trabajo mediante "peer programming" en la que un miembro del equipo participaba activamente en el desarrollo mientras el otro analiza el código realizado y proporciona feedback o propuestas de mejora a este. Dicha metodología también ayudó en la realización de las pruebas, ya que mientras una persona realizaba la funcinalidad, la otra ya se encontraba pensando los posibles test que podían ser implementados.
