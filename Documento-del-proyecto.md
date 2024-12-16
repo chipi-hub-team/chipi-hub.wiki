@@ -14,7 +14,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 [Benito Hidalgo, Daniel](https://github.com/d4niel980) | 32 | 21 | 610 | 6 | 6 | Implementación por parejas del WI de adición de Satgging Area.  
 [Hernández Sánchez, Miguel](https://github.com/Yato03) | 39 | 48 | 14076 | 6 | 11 | Fakenodo e implementación por parejas de los WI: Download all datasets y UVL editor
 [Navas Remmers, Gonzalo](https://github.com/gonnavrem) | HH | XX | YY | ZZ | II | Descripción breve 
-[Pons Lopez, Sergio](https://github.com/sergiopons-1) | HH | XX | YY | ZZ | II | Descripción breve 
+[Pons Lopez, Sergio](https://github.com/sergiopons-1) | 30 | 10 | 278 | 6 | 4 | Implementación por parejas del WI de adición de Satgging Area. 
 [Ramírez Nuñez, Javier](https://github.com/javramnun) | HH | XX | YY | ZZ | II | Descripción breve 
 [Salas Muñoz, Jesús](https://github.com/JSalasM5) | HH | XX | YY | ZZ | II | Descripción breve 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
@@ -85,7 +85,38 @@ Se explicará el sistema desarrollado desde un punto de vista funcional y arquit
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
-Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
+
+#### **Entorno de desarrollo utilizado**
+
+El entorno de desarrollo del proyecto ha sido **Visual Studio Code**, una herramienta conocida y usada por todos los miembros del equipo en asignaturas de años anteriores. Su elección se debe a que la asignatura de Evolución y Gestión de la Configuración demandaba su uso. Por suerte, todo el equipo había trabajado con anterioridad con este entorno, lo que permitió un inicio rápido.
+Visual Studio Code destaca por ser un editor de código ligero, altamente personalizable y compatible con una gran cantidad de lenguajes y herramientas. Las extensiones que se han utilizado han sido una de Docker, Python, Debugpy, Python indent, Flake8, ESLint, PyPi Assistant y Flask Snippets. Algunas de estas se explicarán más abajo.
+
+Las tecnologías utilizadas para el desarrollo del proyecto con sus correspondientes versiones son las siguientes: **Python 3.12.3**, **Flask 3.0.3** y **Docker 27.3.1**. 
+
+1. **Python**: Este lenguaje de programación fue la base de uvlhub, ideal para aplicaciones complejas. Python es conocido por sus grandes bibliotecas y frameworks. Todo el trabajo se ha realizado a través de un entorno virtual.
+
+2. **Flask**: Como framework de microservicios, Flask fue utilizado para crear la API del proyecto y gestionar la lógica del backend. Es simple y rápido de usar por lo que creemos que es adecuado para el proyecto. El propio proyecto se arranca utilizando el comando "flask run".
+
+3. **Docker**: Docker es una herramienta de despliegue continuo que permite empaquetar la aplicación y sus dependencias en contenedores, asegurando que el proyecto pueda ejecutarse de la misma manera en cualquier entorno, ya sea en desarrollo o producción. 
+
+#### **Características de Visual Studio Code**
+
+Visual Studio Code tiene implementadas gran cantidad de extensiones que complementaron las tecnologías ya mencionadas. Entre las extensiones más importantes utilizadas en el proyecto destacan:
+
+- **Python Extension for VS Code**: Proporciona características avanzadas como el autocompletado.
+- **Docker Extensión**: Facilita la creación y gestión de contenedores directamente desde el editor.
+- **Flake8**: Proporciona correcciones de formato al código para aumentar su legibilidad, como por ejemplo el número de líneas en blanco entre funciones o poner un espacio justo después de poner un "#" de un comentario.
+
+Estas extensiones ayudan al correcto despliegue, que fueron combinadas con las funciones predeterminadas de VS Code, como el soporte para terminales integrados y la depuración avanzada, crearon un entorno ideal para el desarrollo del proyecto.
+
+### **Pasos a seguir para la instalación**
+
+La instalación del sistema viene dada por la web pública de uvlhub. Todos los pasos necesarios para la instalación se encuentran descritos con total lujo de detalle en el [Manual de Instalación de uvlhub](https://docs.uvlhub.io/installation/manual_installation). Este manual abarca cada etapa del proceso, desde los requisitos previos hasta la configuración final del sistema, proporcionando instrucciones claras y concisas.
+
+#### **Breve Conclusión del entorno de desarrollo**
+
+El entorno de desarrollo utilizado en este proyecto, combina Python, Flask, Docker y Visual Studio Code. La disponibilidad de documentación detallada garantiza que el sistema sea accesible para una amplia audiencia.
+
 
 ### Ejercicio de propuesta de cambio
 Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
