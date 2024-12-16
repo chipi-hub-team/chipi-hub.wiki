@@ -12,7 +12,7 @@
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Benito Hidalgo, Daniel](https://github.com/d4niel980) | HH | XX | YY | ZZ | II | Descripción breve 
+[Benito Hidalgo, Daniel](https://github.com/d4niel980) | HH | XX | YY | 6 | II | Implementación por parejas del WI de adición de Satgging Area  
 [Hernández Sánchez, Miguel](https://github.com/Yato03) | HH | XX | YY | ZZ | II | Descripción breve 
 [Navas Remmers, Gonzalo](https://github.com/gonnavrem) | HH | XX | YY | ZZ | II | Descripción breve 
 [Pons Lopez, Sergio](https://github.com/sergiopons-1) | HH | XX | YY | ZZ | II | Descripción breve 
