@@ -1,4 +1,4 @@
-# Paágina principal de la Wiki de chipi-hub
+# Página principal de la Wiki de chipi-hub
 
 Bienvenidos a la wiki de chipi-hub, un proyecto desarrollado para la asignatura de Evolución y Gestión de la Configuración que tiene por objetivo implementar una serie de cambios a UVLHub, un repositorio de modelos de características en formato UVL.
 
