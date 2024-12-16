@@ -63,9 +63,20 @@ La elección final y actualizada puede verse aquí abajo:
      * Iniciar sesión con validación de e-mail: Consiste en la introducción de un mecanismo que permita al usuario validar su e-mail al iniciar sesión mediante el envió de un código a su correo electrónico
 
 Una vez con la elección realizada, se comenzó con la creación de una presentación que mostraría un prototipo de como dichas características funcionarían una vez implementadas en el sistema, dicha presentación se expuso a la profesora, quien dio el visto bueno a los planteamientos, lo que permitió el comienzo del desarrollo de las características.
-Una de las características del desarrollo de este proyecto fue la introducción de la metodología de trabajo mediante "peer programming" en la que un miembro del equipo participaba activamente en el desarrollo mientras el otro analiza el código realizado y proporciona feedback o propuestas de mejora a este. Dicha metodología también ayudó en la realización de las pruebas, ya que mientras una persona realizaba la funcinalidad, la otra ya se encontraba pensando los posibles test que podían ser implementados.
-Siguiendo con el desarrollo de los tests, se procuró realizar un testeo de calidad intentado usar diferentes tipos de pruebas (Pruebas de interfaz con Selenium, pruebas unitarias, tests de carga con Locust...) según las características del WI a implementar, lo que conlleva que se realicen menos pruebas, pero de mas calidad.
 
+Una de las características del desarrollo de este proyecto fue la introducción de la metodología de trabajo mediante "peer programming" en la que un miembro del equipo participaba activamente en el desarrollo mientras el otro analiza el código realizado y proporciona feedback o propuestas de mejora a este. Esta forma de trabajo no solo nos ayudó a mejorar la calidad del código, sino que también permitió hacer una mejor planificación de pruebas, ya que mientras una persona implementaba la funcionalidad, el compañero ya sopesaba los posibles casos de prueba.
+
+Siguiendo con el desarrollo de los tests, se procuró realizar un testeo de calidad, intentado usar diferentes tipos de pruebas según las características del WI a implementar.
+Principalmente se ha trabajado con 3 tipos de pruebas:
+
+* Pruebas de interfaz con Selenium: Estas pruebas fueron realizadas con el objetivo de verificar que las funcionalidades de la interfaz, como el sistema de rating o la publicación de datasets con los botone implementados funcionaran correctamente y fueran lo suficientemente intuitivas.
+
+* Pruebas unitarias: Se utilizaron para validar el comportamiento de funciones individuales en el backend, asegurando que cada componente del sistema cumpliera con sus requisitos específicos.
+
+* Pruebas de carga con Locust: Estas pruebas analizaron el desempeño del sistema bajo diferentes niveles de tráfico, de este tipo existen menos pruebas implementadas, pero podemos dar algún ejemplo, como es la prueba de carga realizada para comprobar que la publicación de datasets funciona correctamente en todas las circunstancias
+
+Como equipo, decidimos priorizar la realización de u testeo lógico y de calidad a la cantidad, lo que facilitó el proceso de integración de los cambios en nuestra rama master.
+Con todo desarrollado y las pruebas realizadas y ejecutándose de forma correcta, lo unico que nos quedó es realizar y aceptar las pull request conforme se iban acabando los diferentes WI, no sin antes realizar una revisión de los resultados ofrecidos por los diferentes scripts de análisis del codigo y validación de pruebas, y revisar manualmente los diferentes archivos modificados.
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
 Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
