@@ -11,7 +11,7 @@
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Benito Hidalgo, Daniel](https://github.com/d4niel980) | 32 | 21 | 610 | 6 | 6 | Implementación por parejas del WI de adición de Satgging Area  
+[Benito Hidalgo, Daniel](https://github.com/d4niel980) | 32 | 21 | 610 | 6 | 6 | Implementación por parejas del WI de adición de Satgging Area.  
 [Hernández Sánchez, Miguel](https://github.com/Yato03) | 39 | 48 | 14076 | 6 | 11 | Fakenodo e implementación por parejas de los WI: Download all datasets y UVL editor
 [Navas Remmers, Gonzalo](https://github.com/gonnavrem) | HH | XX | YY | ZZ | II | Descripción breve 
 [Pons Lopez, Sergio](https://github.com/sergiopons-1) | HH | XX | YY | ZZ | II | Descripción breve 
@@ -34,7 +34,31 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 * [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
 
 ## Resumen ejecutivo (800 palabras aproximadamente)
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
+Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
+* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
+* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
+* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
+
+## Resumen ejecutivo (800 palabras aproximadamente)
+Como equipo, se nos ha encargado la tarea de implementar una serie de características adicionales a UVLHub.io, un repositorio de modelos de características en formato UVL. El primer paso en la realización del proyecto consistió en debatir y elegir las políticas y procesos relacionados a la gestión de cambios e incidencias, repitiéndose dicho paso para la integración continua del proyecto.
+Una vez que se aclararon las cuestiones relacionadas a la gestión del proyecto, se realizó la elección de las diferentes características a implementar o "WorkItems", en nuestro caso se optó por realizar el siguiente conjunto de WI:
+
+  * **WI dificiles**:
+        * Introduccón de fakenodo
+        * Implementar Stagging area
+        * Introducir un editor de UVL
+
+      * **WI medios**:
+        * Introducir rating a los datasets
+        * Función de descargar datasets
+
+      * **WI fáciles**:
+        * Función para ver perfiles de otros usuarios
+        * Iniciar sesión con validación de e-mail
+
+Con la elección de los WI comenzó el desarrollo de dichas características, que fue realizado siguiendo la metodología de trabajo de "peer programming" en la que un miembro del equipo participaba activamente en el desarrollo mientras el otro analiza el código realizado y proporciona feedback o propuestas de mejora a este. Dicha metodología también ayudó en la realización de las pruebas, ya que mientras una persona realizaba la funcinalidad, la otra ya se encontraba pensando los posibles test que podían ser implementados.
+Siguiendo con el desarrollo de los tests, se procuró realizar un testeo de calidad intentado usar diferentes tipos de pruebas (Pruebas de interfaz con Selenium, pruebas unitarias, tests de carga con Locust...) según las características del WI a implementar.
+
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
 Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
