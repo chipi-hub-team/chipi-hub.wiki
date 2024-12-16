@@ -15,7 +15,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 [Hernández Sánchez, Miguel](https://github.com/Yato03) | 39 | 48 | 14076 | 6 | 11 | Fakenodo e implementación por parejas de los WI: Download all datasets y UVL editor
 [Navas Remmers, Gonzalo](https://github.com/gonnavrem) | HH | XX | YY | ZZ | II | Descripción breve 
 [Pons López, Sergio](https://github.com/sergiopons-1) | 30 | 10 | 278 | 6 | 4 | Implementación por parejas del WI de adición de Satgging Area y view user profile. 
-[Ramírez Nuñez, Javier](https://github.com/javramnun) | HH | XX | YY | ZZ | II | Descripción breve 
+[Ramírez Nuñez, Javier](https://github.com/javramnun) | HH | XX | YY | ZZ | II | Implementación por parejas del WI Sign Up Validation. 
 [Salas Muñoz, Jesús](https://github.com/JSalasM5) | HH | XX | YY | ZZ | II | Descripción breve 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
