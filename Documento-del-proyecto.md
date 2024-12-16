@@ -109,7 +109,7 @@ Visual Studio Code tiene implementadas gran cantidad de extensiones que compleme
 
 Estas extensiones ayudan al correcto despliegue, que fueron combinadas con las funciones predeterminadas de VS Code, como el soporte para terminales integrados y la depuración avanzada, crearon un entorno ideal para el desarrollo del proyecto.
 
-### **Pasos a seguir para la instalación**
+#### **Pasos a seguir para la instalación**
 
 La instalación del sistema viene dada por la web pública de uvlhub. Todos los pasos necesarios para la instalación se encuentran descritos con total lujo de detalle en el [Manual de Instalación de uvlhub](https://docs.uvlhub.io/installation/manual_installation). Este manual abarca cada etapa del proceso, desde los requisitos previos hasta la configuración final del sistema, proporcionando instrucciones claras y concisas.
 
