@@ -34,30 +34,36 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 * [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
 
 ## Resumen ejecutivo (800 palabras aproximadamente)
-Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
+Como equipo, se nos ha encargado la tarea de implementar una serie de características adicionales a UVLHub.io, un repositorio de modelos de características en formato UVL, este proyecto representa un desafío técnico y organizativo debido a que no solo se basa en el desarrollo de ampliaciones a un portal, sino que es igual de importante la realización de una gestión correcta de los diferentes aspectos dentro del desarrollo, como la gestión del código o la integración continua
 
-## Resumen ejecutivo (800 palabras aproximadamente)
-Como equipo, se nos ha encargado la tarea de implementar una serie de características adicionales a UVLHub.io, un repositorio de modelos de características en formato UVL. El primer paso en la realización del proyecto consistió en debatir y elegir las políticas y procesos relacionados a la gestión de cambios e incidencias, repitiéndose dicho paso para la integración continua del proyecto.
-Una vez que se aclararon las cuestiones relacionadas a la gestión del proyecto, se realizó la elección de las diferentes características a implementar o "WorkItems", en nuestro caso se optó por realizar el siguiente conjunto de WI:
+El primer paso en la realización del proyecto consistió, precisamente en debatir y seleccionar las políticas y procesos relacionados a la gestión de cambios e incidencias, algunos aspectos incluidos en dicho proceso son:
+* La política y formato de commits
+* Política de versionado de la aplicación 
+* Política de ramas del proyecto
+
+Este paso se repitió, ahora centrándose en la integración continua del proyecto, apra el cual se decidió seguir y adaptar los principios que Martin Fowler propuso para la el desarrollo de proyectos.
+Toda esta informacion fue almacenada en el documento de Acta fundacional, que también nos sirvió para establecer una primera selección de las diferentes características o "WorkItems" a introducir en la plataforma, que tuvo que ser actualizada debido a la falta de un WI de clase difícil.
+La elección final y actualizada puede verse aquí abajo:
 
   * **WI dificiles**:
-        * Introduccón de fakenodo
-        * Implementar Stagging area
-        * Introducir un editor de UVL
+        * Introduccón de fakenodo: Característica obligatoria para todos los proyectos, permite simular la API de Zenodo con el fin de evitar que dicha API se vea colapsada a peticiones
+
+        * Implementar Stagging area: Esta funcionalidad tiene por objetivo establecer un paso previo a la publicación de los datatsets en zenodo, que permita al usuario comprobar o editar el dataset antes de publicarlo permanentemente. Esta funcionalidad va dirigida exclusivamente a la introducción de este nuevo flujo de trabajo, no a la posibilidad de editar datasets.
+
+        * Introducir un editor de UVL: Se basa en la introducción de una herramienta dentro de la plataforma que permita editar los modelos de características de los datasets propios del usuario
 
       * **WI medios**:
-        * Introducir rating a los datasets
-        * Función de descargar datasets
+        * Introducir rating a los datasets: Introducir una mecanica que permita a los usuarios realizar una valoración del dataset, en nuestro caso se optó por la introducción de la valoración mediante estrellas.
+
+        * Función de descargar datasets: Esta funcionalidad pretende dar al usuario la oportunidad de descargar todos los datasets que hay subidos a la plataforma.
 
       * **WI fáciles**:
-        * Función para ver perfiles de otros usuarios
-        * Iniciar sesión con validación de e-mail
+        * Función para ver perfiles de otros usuarios: Esta funcionalidad, como indica su nombre, consiste en implementar una actualización del sistema en la que se permita acceder a los perfiles de otros usuarios
+        * Iniciar sesión con validación de e-mail: Consiste en la introducción de un mecanismo que permita al usuario validar su e-mail al iniciar sesión mediante el envió de un código a su correo electrónico
 
-Con la elección de los WI comenzó el desarrollo de dichas características, que fue realizado siguiendo la metodología de trabajo de "peer programming" en la que un miembro del equipo participaba activamente en el desarrollo mientras el otro analiza el código realizado y proporciona feedback o propuestas de mejora a este. Dicha metodología también ayudó en la realización de las pruebas, ya que mientras una persona realizaba la funcinalidad, la otra ya se encontraba pensando los posibles test que podían ser implementados.
-Siguiendo con el desarrollo de los tests, se procuró realizar un testeo de calidad intentado usar diferentes tipos de pruebas (Pruebas de interfaz con Selenium, pruebas unitarias, tests de carga con Locust...) según las características del WI a implementar.
+Una vez con la elección realizada, se comenzó con la creación de una presentación que mostraría un prototipo de como dichas características funcionarían una vez implementadas en el sistema, dicha presentación se expuso a la profesora, quien dio el visto bueno a los planteamientos, lo que permitió el comienzo del desarrollo de las características.
+Una de las características del desarrollo de este proyecto fue la introducción de la metodología de trabajo mediante "peer programming" en la que un miembro del equipo participaba activamente en el desarrollo mientras el otro analiza el código realizado y proporciona feedback o propuestas de mejora a este. Dicha metodología también ayudó en la realización de las pruebas, ya que mientras una persona realizaba la funcinalidad, la otra ya se encontraba pensando los posibles test que podían ser implementados.
+Siguiendo con el desarrollo de los tests, se procuró realizar un testeo de calidad intentado usar diferentes tipos de pruebas (Pruebas de interfaz con Selenium, pruebas unitarias, tests de carga con Locust...) según las características del WI a implementar, lo que conlleva que se realicen menos pruebas, pero de mas calidad.
 
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
