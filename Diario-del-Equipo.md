@@ -33,7 +33,7 @@ El propósito de esta página es mostrar en un vistazo rápido información bás
 
 * Asistentes: Daniel Benito, Miguel Hernández, Gonzalo Navas, Javier Ramírez, Jesús Salas
 *  Acuerdos tomados:
-  * Acuerdo 2024-01-01: Realizaicón de la elección de los WI a desarrollar, siendo estos los siguientes:
+  * Acuerdo 2024-01-01: Realización de la elección de los WI a desarrollar, siendo estos los siguientes:
       * **WI dificiles**:
         * Introduccón de fakenodo
         * Implementar Stagging area
@@ -63,9 +63,9 @@ Puede encontrarse información mas detallada sobre estos puntos en la sección *
         * Introducir un editor de UVL
 
 
-  * Acuerdo 2024-02-02: Asignación de los WI a realizar: Para la realización de los diferentes WI se establecieron 3 subequipos de 2 personas cada uno, para realizar cada WI mediante peer programing,la primera asignación quedó así:
+  * Acuerdo 2024-02-02: Asignación de los WI a realizar: Para la realización de los diferentes WI se establecieron 3 subequipos de 2 personas cada uno, para realizar cada WI mediante peer programing, la primera asignación quedó así:
       * **WI dificiles**:
-        * Introduccón de fakenodo: MIguel Hernandez
+        * Introducción de fakenodo: Miguel Hernandez
         * Implementar Stagging area
         * Introducir un editor de UVL: Miguel Hernández, Gonzalo Navas
 
@@ -75,16 +75,16 @@ Puede encontrarse información mas detallada sobre estos puntos en la sección *
 
       * **WI fáciles**:
         * Función para ver perfiles de otros usuarios: Daniel Benito, Sergio Pons
-        * Iniciar sesion con validación de e-mail: Javier Ramírez, Jesús Salas
+        * Iniciar sesión con validación de e-mail: Javier Ramírez, Jesús Salas
 
-    El unico WI que no fue asignado a una pareja fue la introducción a fakenodo, ya que debido a la importancia de este WI se decidio que fuera realizado por un solo integrante para evitar problemas derivados del desarrollo en pareja.
+    El único WI que no fue asignado a una pareja fue la introducción a fakenodo, ya que debido a la importancia de este WI se decidió que fuera realizado por un solo integrante para evitar problemas derivados del desarrollo en pareja.
 
 ## ACTA 2024-03
 * Asistentes: Daniel Benito, Miguel Hernández, Gonzalo Navas, Javier Ramírez, Jesús Salas
 * Acuerdos tomados:
   * Acuerdo 2024-03-01: Actualización de la asignación de WI: Tras acabar los primeros WI, se realizó una nueva asignación de trabajo,quedando de la siguiente forma:
       * **WI dificiles**:
-        * Introduccón de fakenodo: MIguel Hernandez
+        * Introduccón de fakenodo: Miguel Hernandez
         * Implementar Stagging area: Daniel Benito, Sergio Pons
         * Introducir un editor de UVL: Miguel Hernández, Gonzalo Navas
 
@@ -94,4 +94,4 @@ Puede encontrarse información mas detallada sobre estos puntos en la sección *
 
       * **WI fáciles**:
         * Función para ver perfiles de otros usuarios: Daniel Benito, Sergio Pons
-        * Iniciar sesion con validación de e-mail: Javier Ramírez, Jesús Salas
+        * Iniciar sesión con validación de e-mail: Javier Ramírez, Jesús Salas
