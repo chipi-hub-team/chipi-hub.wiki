@@ -1,6 +1,5 @@
 # Chipi-hub
-(usar el nombra del proyecto siguiendo el patrón indicado)
-* grupo X (1, 2 o 3 según corresponda)
+* grupo 2
 * Curso escolar: 2024/2025
 * Asignatura: Evolución y gestión de la configuración
 
