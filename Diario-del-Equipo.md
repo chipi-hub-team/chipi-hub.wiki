@@ -10,8 +10,7 @@ El propósito de esta página es mostrar en un vistazo rápido información bás
    2. [ACTA 2024-02](#acta-2024-02)
 
 # Chipi-hub
-(usar el nombra del proyecto siguiendo el patrón indicado)
-* grupo X (1, 2 o 3 según corresponda)
+* grupo 2 
 * Curso escolar: 2024/2025
 * Asignatura: Evolución y gestión de la configuración
 ## Miembros del grupo (en orden alfabético según apellido): 
