@@ -13,7 +13,7 @@
 | [Navas Remmers, Gonzalo](https://github.com/gonnavrem) | [1-10] |
 | [Pons Lopez, Sergio](https://github.com/sergiopons-1) | [1-10] |
 | [Ramírez Núñez, Javier](https://github.com/javramnun) | [1-10] |
-| [Salas Muñoz, Jesús](https://github.com/JSalasM5) | [1-10] |
+| [Salas Muñoz, Jesús](https://github.com/JSalasM5) | [7] |
 
 
 ## Enlaces de interés:
