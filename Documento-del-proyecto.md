@@ -15,7 +15,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 [Pons López, Sergio](https://github.com/sergiopons-1) | 30 | 10 | 278 | 6 | 4 | Implementación por parejas del WI de adición de Satgging Area y view user profile. 
 [Ramírez Nuñez, Javier](https://github.com/javramnun) | 36 | 5 | 335 | 6 | 2 | Implementación por parejas del WI Sign Up Validation. 
 [Salas Muñoz, Jesús](https://github.com/JSalasM5) | 32 | 4 | 596 | 6 | 3 | Implementación por parejas del WI Sign Up Validation.  
-**TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
+**TOTAL** | 214  | tXX | tYY | 44 | 34 | Descripción breve 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Horas: número de horas empleadas en el proyecto
