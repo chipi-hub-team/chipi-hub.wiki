@@ -24,12 +24,10 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
   * Test: solo contar los test realizados por el equipo nuevos
   * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
   * Work Item: principal WI del que se ha hecho cargo el miembro del proyecto
-  * Se puede comprobar la información alamcenada en la tabla viendo la sección de "insights del proyecto"
+  * Se puede comprobar la información de la tabla viendo la sección de "insights" del proyecto.
+
 ### Integración con otros equipos
-Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
+No se ha realizado la integración con otros equipos, este proyecto es de tipo Single.
 
 ## Resumen ejecutivo (800 palabras aproximadamente)
 Como equipo, se nos ha encargado la tarea de implementar una serie de características adicionales a UVLHub.io, un repositorio de modelos de características en formato UVL, este proyecto representa un desafío técnico y organizativo debido a que no solo se basa en el desarrollo de ampliaciones a un portal, sino que es igual de importante la realización de una gestión correcta de los diferentes aspectos dentro del desarrollo, como la gestión del código o la integración continua
@@ -139,7 +137,34 @@ El entorno de desarrollo utilizado en este proyecto, combina Python, Flask, Dock
 
 
 ### Ejercicio de propuesta de cambio
-Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
+
+Partiendo de un nuevo cambio pedido: "Actualizar botón de creación de datasets de la sección mis datasets", lo primero a realizar es la correspondiente issue, donde almacenaríamos una descripción del cambio a realizar, una serie de criterios de aceptación, así como una prioridad y urgencia del cambio. Tras realizar la asignación de dicha issue, el encargado elaborará una rama de tipo "Feat/nombre-work-item" en la que se elaborará el cambio.
+Una vez que se comience el trabajo en dicha rama, el encargado de la issue la moverá a la sección "In progress" del proyecto de GitHub, en este caso especifico, el cambio solo requiere de modificar una de las templates del proyecto, alojada en `app/modules/dataset/templates/dataset/list_datasets.html`
+La modificación a introducir sería la siguiente:
+
+```
+ # Actualización aplicada
+ <div class="card-body">
+                    <p class="card-text">
+                        You don't have unpublished datasets
+                    </p>
+                    <a href="{{ url_for('dataset.create_dataset') }}" class="btn btn-primary">
+                        Create a dataset</a>
+                </div>
+``` 
+Actualizandose el texto del botón para reflejar mejor la acción a realizar, previamente el botón se mostraba así:
+```
+ # Estado actual del botón
+<div class="card-body">
+                    <p class="card-text">
+                        You don't have unpublished datasets
+                    </p>
+                    <a href="{{ url_for('dataset.create_dataset') }}" class="btn btn-primary">
+                        Upload dataset</a>
+                </div>
+```
+Tras la realización del cambio seria necesario introducir el testing a este, debido a que es una modificación meramente visual, sería posible introducir testeo de interfaz mediante selenium para comprobar que el botón aparece de forma correcta. 
+Con el desarrollo de los tests y los cambios realizados y subidos a la rama siguiendo las políticas de commit, es hora de realizar la pull request y pasar el cambio a master, no sin antes mover a "In review" la issue asociada, una vez que los diferentes scripts de integración continua se realicen y den la aprobación, y que los revisores asignados comprueben los cambios y den el visto bueno, puede procederse al fusionar la rama feat con la principal, master, entrando la issue a la sección "Done". Tras la fusión, la rama creada para el cambio será borrada.
 
 ### Conclusiones y trabajo futuro
 Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
