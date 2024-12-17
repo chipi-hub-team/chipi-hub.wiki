@@ -11,11 +11,11 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Benito Hidalgo, Daniel](https://github.com/d4niel980) | [35](https://ibb.co/WzGRhtX) | [21](https://ibb.co/HzsDG4F) | 610 | 6 | 6 | Implementación por parejas de los WI: adición de Satgging Area y visualización de perfil de otros usuarios  
 [Hernández Sánchez, Miguel](https://github.com/Yato03) | [43](https://ibb.co/d5P1sHC) | 49 | 14076 | 6 | 11 | Fakenodo e implementación por parejas de los WI: Download all datasets, UVL editor y rating datasets
-[Navas Remmers, Gonzalo](https://github.com/gonnavrem) | 38 | XX | YY | 14 | 8 | Implementación por parejas de Download all datasets, UVL editor y Rate datasets. 
-[Pons López, Sergio](https://github.com/sergiopons-1) | 30 | 10 | 278 | 6 | 4 | Implementación por parejas del WI de adición de Satgging Area y view user profile. 
+[Navas Remmers, Gonzalo](https://github.com/gonnavrem) | 38 | 13 | YY | 14 | 8 | Implementación por parejas de Download all datasets, UVL editor y Rate datasets. 
+[Pons López, Sergio](https://github.com/sergiopons-1) | 30 | 10 | 278 | 7 | 4 | Implementación por parejas del WI de adición de Satgging Area y view user profile. 
 [Ramírez Nuñez, Javier](https://github.com/javramnun) | 36 | 5 | 335 | 6 | 2 | Implementación por parejas del WI Sign Up Validation. 
 [Salas Muñoz, Jesús](https://github.com/JSalasM5) | 32 | 4 | 596 | 6 | 3 | Implementación por parejas del WI Sign Up Validation.  
-**TOTAL** | 214  | tXX | tYY | 44 | 34 | Estas estadísticas muestran todo el trabajo realizado en la implementación de los WI elegidos para el proyecto
+**TOTAL** | 214  | tXX | tYY | 45 | 34 | Estas estadísticas muestran todo el trabajo realizado en la implementación de los WI elegidos para el proyecto
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Horas: número de horas empleadas en el proyecto
