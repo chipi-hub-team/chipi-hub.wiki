@@ -12,7 +12,7 @@
 | [Hernández Sánchez, Miguel](https://github.com/Yato03) | [1-10] |
 | [Navas Remmers, Gonzalo](https://github.com/gonnavrem) | [1-10] |
 | [Pons Lopez, Sergio](https://github.com/sergiopons-1) | [1-10] |
-| [Ramírez Núñez, Javier](https://github.com/javramnun) | [1-10] |
+| [Ramírez Núñez, Javier](https://github.com/javramnun) | [7] |
 | [Salas Muñoz, Jesús](https://github.com/JSalasM5) | [7] |
 
 
