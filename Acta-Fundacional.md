@@ -24,11 +24,9 @@ Para realizar una correcta gestión de las ramas durante el desarrollo del proye
 
 * **Rama master**: Esta será la rama que contendrá la última versión completamente operativa de nuestros cambios en forma de release. Esta rama debe permanecer siempre estable y sin fallos.
 
-* **Rama develop**: En esta rama se realizarán las fusiones de las distintas actividades con el fin de evitar la introducción de errores fatales en la rama main. 
+* **Ramas feature**: Estas ramas se crearán a partir de la rama master para el desarrollo de las diferentes funcionalidades a introducir.
 
-* **Ramas feature**: Estas ramas se crearán a partir de la rama develop para el desarrollo de las diferentes funcionalidades a introducir.
-
-* **Rama deploy**: El único fin de esta rama es realizar el despliegue de la aplicación.
+* **Ramas fix**: Estas ramas se crearán a partir de la rama master con el fín de introducir una actualización o corrección relacionada a WI ya integrados en la rama principal
 
 Para desarrollar la fusión de una rama de feature hacia la rama develop será **necesaria** la **aprobación** de la **pull request** por parte de al menos **un integrante** del equipo.
 
@@ -47,7 +45,7 @@ Los posibles `type` que se han establecido son:
 * `docs`: Adición o cambios de documentación.
 * `style`: formateo del código, sin cambiarlo como tal.
 * `refactor`: Refactorización de código.
-* `test`: Nuevos tests, cambios o su refactorización.
+* `test`: Nuevos tests, cambios en ellos o su refactorización.
 * `chore`: Tareas que no incumben al código de la aplicación: dependencias, configuración, etc.
 
 El `scope` es opcional. En caso de **no** tener `scope` se **eliminarán** los **paréntesis** que lo contienen. La sección de `body`  se escribirá en **imperativo**. Incluye la **motivación** al cambio. Por último, el `footer`  se usa para hacer **referencia** a los **issues** como por ejemplo al cerrarlos (`Closes #123`). 
@@ -69,8 +67,8 @@ Usando la información dada en las sesiones de teoría relacionadas a este punto
 * Mantener un **único** **repositorio** de código.
 * **Automatizar** los **build**.
 * Hacer que los **build** sean **auto-testeables**.
-* Todo el mundo hace **merge** a la rama develop **continuamente** para **integrarlo** con el resto del **código**.
-* Todos los **commits** deben **lanzar** un **trabajo** de **integración** en una máquina de integración.
+* Todo el mundo hace **merge** a la rama master **continuamente** para **integrarlo** con el resto del **código**.
+* Todos los **commits** hacia **master** deben **lanzar** un **trabajo** de **integración** en una máquina de integración.
 * Hacer los **build** **rápidos** y **cortos**.
 * Hacer las **pruebas** en un **clone** del **entorno** de **producción**.
 * Todo el mundo puede ver lo que está pasando.
