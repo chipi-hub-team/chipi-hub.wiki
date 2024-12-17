@@ -7,11 +7,9 @@
 
 ### Indicadores del proyecto
 
-(_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
-
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Benito Hidalgo, Daniel](https://github.com/d4niel980) | 32 | 21 | 610 | 6 | 6 | Implementación por parejas del WI de adición de Satgging Area.  
+[Benito Hidalgo, Daniel](https://github.com/d4niel980) | 35 | 21 | 610 | 6 | 6 | Implementación por parejas de los WI: adición de Satgging Area y visualización de perfil de otros usuarios  
 [Hernández Sánchez, Miguel](https://github.com/Yato03) | 39 | 48 | 14076 | 6 | 11 | Fakenodo e implementación por parejas de los WI: Download all datasets y UVL editor
 [Navas Remmers, Gonzalo](https://github.com/gonnavrem) | HH | XX | YY | ZZ | II | Descripción breve 
 [Pons López, Sergio](https://github.com/sergiopons-1) | 30 | 10 | 278 | 6 | 4 | Implementación por parejas del WI de adición de Satgging Area y view user profile. 
@@ -26,7 +24,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
   * Test: solo contar los test realizados por el equipo nuevos
   * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
   * Work Item: principal WI del que se ha hecho cargo el miembro del proyecto
-
+  * Se puede comprobar la información alamcenada en la tabla viendo la sección de "insights del proyecto"
 ### Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
 * [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
