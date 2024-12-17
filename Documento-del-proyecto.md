@@ -100,7 +100,16 @@ En cuanto a los cambios implementados, tenemos los siguientes:
 * **Validación de email**: seguridad adicional en el inicio de sesión mediante un código enviado tras el registro.
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
+
+En primer lugar debemos asignar los WI a los miembros del equipo que le corresponda. Creamos una issue por cada una de las tareas y le asignamos la prioridad que tiene en nuestro trabajo, reflejará como de importante creemos que es realizar esa tarea para el desarrollo del trabajo, y le asignamos también la urgencia, con esto indicaremos el tiempo del que disponemos para hacer esta tarea. A mayor urgencia, mayor será la presión para asegurar que la tarea se complete lo antes posible.
+
+Por cada WI, tendremos que tener creada una rama. Ésta la creará la persona que tenga asignado dicho WI. En cada rama, se avanzará realizando commits que deben respetar nuestra política de commits.
+
+Cuando el WI esté finalizado, tendremos que hacer una pull requets. Es necesario asignar a dos personas que no hayan trabajado en ese WI para realizar la revisión. Una vez que la pull requets haya completado satisfactoriamente las comprobaciones de formato, test y Codacy, y las dos personas asignadas consideren que el trabajo está bien realizado, entonces se realiza el merge a la rama master.
+
+En caso de que ocurra algún error una vez se haya aceptado la pull requets, debemos volver a hacer todos los pasos expuestos anteriormente, con la diferencia de que al mergear a master, la rama del WI tenemos que borrarla, por tanto se creará una nueva rama para dicho WI pero esta vez deberá empezar por "fix/" y el nombre del WI. Tambien debemos asignarle la issue de "fix:" para este WI.
+
+Una vez el error se solocione
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
 
