@@ -16,7 +16,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 [Navas Remmers, Gonzalo](https://github.com/gonnavrem) | HH | XX | YY | ZZ | II | Descripción breve 
 [Pons López, Sergio](https://github.com/sergiopons-1) | 30 | 10 | 278 | 6 | 4 | Implementación por parejas del WI de adición de Satgging Area y view user profile. 
 [Ramírez Nuñez, Javier](https://github.com/javramnun) | HH | XX | YY | ZZ | II | Implementación por parejas del WI Sign Up Validation. 
-[Salas Muñoz, Jesús](https://github.com/JSalasM5) | 32 | 4 | 596 | 6 | 3 | Descripción breve 
+[Salas Muñoz, Jesús](https://github.com/JSalasM5) | 32 | 4 | 596 | 6 | 3 | Implementación por parejas del WI Sign Up Validation.  
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
