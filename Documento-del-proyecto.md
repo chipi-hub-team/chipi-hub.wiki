@@ -79,7 +79,29 @@ Como equipo, decidimos priorizar la realización de u testeo lógico y de calida
 Con todo desarrollado y las pruebas realizadas y ejecutándose de forma correcta, lo unico que nos quedó es realizar y aceptar las pull request conforme se iban acabando los diferentes WI, no sin antes realizar una revisión de los resultados ofrecidos por los diferentes scripts de análisis del codigo y validación de pruebas, y revisar manualmente los diferentes archivos modificados.
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
-Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
+El sistema usado, UVLHub.io (junto con las modificaciones realizadas por nuestro equipo), es una plataforma cuya funcionalidad se basa en la gestión de modelos de características en formato UVL. Su propósito principal es proporcionar un espacio centralizado donde los usuarios puedan realizar numerosas operaciones y tareas con dichos modelos: almacenarlos, editarlos, descargarlos y valorarlos. Este sistema ha sido diseñado siguiendo una arquitectura modular y escalable, con integraciones clave para garantizar su usabilidad y accesibilidad.
+
+Desde el punto de vista funcional, el sistema se centra en proporcionar una experiencia intuitiva y eficiente a los usuarios que quieran trabajar con modelos de características. Esto se consigue mediante funcionalidades clave:
+* **Gestión de usuarios**: registro e inicio de sesión con validación por correo electrónico, acceso a perfiles de otros usuarios para fomentar la interacción y colaboración.
+* **Gestión de modelos de características**: subida, edición y descarga de modelos en formato UVL, visualización de modelos subidos por otros usuarios, introducción de un sistema de valoraciones mediante estrellas para evaluar modelos.
+* **Publicación en Zenodo**: integración con Zenodo para garantizar la persistencia de los modelos en un entorno abierto y accesible.
+* **Editor de UVL**: edición directa de los modelos de características para proporcionar flexibilidad en la personalización y modificación de los mismos.
+* **Staging Area**: paro previo a la publicación en Zenodo que permite verificar y ajustar los modelos antes de su publicación final.
+* **Pruebas y simulación**: uso de Fakenodo para simular interacciones con la API de Zenodo, evitando saturación y mejorandotelas la capacidad de pruebas.
+
+Respecto a la visión técnica, UVLHUB.io sigue una arquitectura basada en microservicios, organizada en varios módulos que interactúan entre sí:
+* **Backend**: implementado con Python y Flask, el backend gestiona las solicitudes del usuario, realiza las operaciones principales y se comunica con las integraciones externas como Zenodo y Fakenodo.
+* **Frontend**: desarrollado en HTML, CSS y JavaScript, ofrece una interfaz limpia e intuitiva para las funcionalidades anteriormente descritas. Las interacciones con el backend se realizan mediante API REST.
+* **Integración continua**: se ha implementado un flujo de integracionistas continua basado en Docker y GitHub Actions para garantizar la calidad del código y la fiabilidad del sistema.
+* **Persistencia**: los datos del sistema como usuarios, modelos y valoraciones se almacenan en una base de datos relacional, y los datasets publicados se alojan en Zenodo.
+
+En cuanto a los cambios implementados, tenemos los siguientes:
+* **Integración de Fakenodo**: simulación de la API de Zenodo para pruebas.
+* **Editor de UVL**: interfaz interactiva para modificar modelos.
+* **Staging Area**: validation previa de modelos antes de la publicación en Zenodo.
+* **Sistema de valoración**: mecanismo para valorar los datasets mediante estrellas.
+* **Descarga de datasets**: opción para descargar todos los modelos desde la plataforma.
+* **Validación de email**: seguridad adicional en el inicio de sesión mediante un código enviado tras el registro.
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
