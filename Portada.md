@@ -1,4 +1,4 @@
-# Nombre del proyecto, por ejemplo: chipi-hub
+# Nombre del proyecto: chipi-hub
 
 * grupo 2
 * Curso escolar: 2024/2025
@@ -8,12 +8,12 @@
 
 | Miembro | Implicación |
 | ------------- | ------------- |
-| [Benito Hidalgo, Daniel](https://github.com/d4niel980) | [9] |
-| [Hernández Sánchez, Miguel](https://github.com/Yato03) | [1-10] |
-| [Navas Remmers, Gonzalo](https://github.com/gonnavrem) | [9] |
-| [Pons López, Sergio](https://github.com/sergiopons-1) | [8] |
-| [Ramírez Núñez, Javier](https://github.com/javramnun) | [7] |
-| [Salas Muñoz, Jesús](https://github.com/JSalasM5) | [7] |
+| [Benito Hidalgo, Daniel](https://github.com/d4niel980) | 9 |
+| [Hernández Sánchez, Miguel](https://github.com/Yato03) | 10 |
+| [Navas Remmers, Gonzalo](https://github.com/gonnavrem) | 9 |
+| [Pons López, Sergio](https://github.com/sergiopons-1) | 8 |
+| [Ramírez Núñez, Javier](https://github.com/javramnun) | 7 |
+| [Salas Muñoz, Jesús](https://github.com/JSalasM5) | 7 |
 
 
 ## Enlaces de interés:
