@@ -11,7 +11,7 @@
 | [Benito Hidalgo, Daniel](https://github.com/d4niel980) | [9] |
 | [Hernández Sánchez, Miguel](https://github.com/Yato03) | [1-10] |
 | [Navas Remmers, Gonzalo](https://github.com/gonnavrem) | [1-10] |
-| [Pons Lopez, Sergio](https://github.com/sergiopons-1) | [1-10] |
+| [Pons López, Sergio](https://github.com/sergiopons-1) | [8] |
 | [Ramírez Núñez, Javier](https://github.com/javramnun) | [7] |
 | [Salas Muñoz, Jesús](https://github.com/JSalasM5) | [7] |
 
