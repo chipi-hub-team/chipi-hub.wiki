@@ -9,7 +9,7 @@
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Benito Hidalgo, Daniel](https://github.com/d4niel980) | 35 | 21 | 610 | 6 | 6 | Implementación por parejas de los WI: adición de Satgging Area y visualización de perfil de otros usuarios  
+[Benito Hidalgo, Daniel](https://github.com/d4niel980) | [35](https://ibb.co/WzGRhtX) | [21](https://ibb.co/HzsDG4F) | 610 | 6 | 6 | Implementación por parejas de los WI: adición de Satgging Area y visualización de perfil de otros usuarios  
 [Hernández Sánchez, Miguel](https://github.com/Yato03) | [43](https://ibb.co/d5P1sHC) | 49 | 14076 | 6 | 11 | Fakenodo e implementación por parejas de los WI: Download all datasets, UVL editor y rating datasets
 [Navas Remmers, Gonzalo](https://github.com/gonnavrem) | 38 | XX | YY | 14 | 8 | Implementación por parejas de Download all datasets, UVL editor y Rate datasets. 
 [Pons López, Sergio](https://github.com/sergiopons-1) | 30 | 10 | 278 | 6 | 4 | Implementación por parejas del WI de adición de Satgging Area y view user profile. 
