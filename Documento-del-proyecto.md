@@ -109,7 +109,22 @@ Cuando el WI esté finalizado, tendremos que hacer una pull requets. Es necesari
 
 En caso de que ocurra algún error una vez se haya aceptado la pull requets, debemos volver a hacer todos los pasos expuestos anteriormente, con la diferencia de que al mergear a master, la rama del WI tenemos que borrarla, por tanto se creará una nueva rama para dicho WI pero esta vez deberá empezar por "fix/" y el nombre del WI. Tambien debemos asignarle la issue de "fix:" para este WI.
 
-Una vez el error se solocione
+Una vez el error se solocione se vuelve a crear una pull request, que al igual que antes deberá ser asignada a dos personas ajenas a este WI y deberá pasar también las comprobaciones de formato, test y Codacy.
+
+En el caso de las issues podremos encontrar diferenciados dos tipos. Las issues que pertenecen al trabajo del WI se divide en tres partes:
+
+  * **Description**: en la que se realiza una explicación sobre lo que trata el trabajo que estamos realizando.
+  * **Acceptance Criteria**: donde se especifica las acciones que podremos realizar en caso de que este WI funcione correctamente.
+  * **Priority**: indicamos la prioridad sobre el trabajo que tiene este WI y una justificación de por qué creemos que merece ese nivel.
+
+Por otro lado, encontramos las issues de bug que se divide en las siguientes partes:
+  * **Description**: en la que se realiza una explicación sobre cual es el error que estamos tratando.
+  * **Steps to Reproduce**: donde indicamos los pasos que hemos seguido para detectar este fallo.
+  * **Expected Behavior**: indicamos que es lo que tiene que pasar en caso de que este fallo no existiese. Ej: mostrar un botón.
+  * **Observed Behavior**: indicamos que es lo que obtenemos o vemos en lugar de lo esperado. Ej: no se muestra el botón que debería aparecer.
+  * **Priority**: reflejará como de importante creemos que es realizar esa tarea para el desarrollo del trabajo.
+  * **Urgency**: indicaremos el tiempo del que disponemos para hacer esta tarea. A mayor urgencia, mayor será la presión para asegurar que la   tarea se complete lo antes posible.
+  * **Additional information**: en caso de que queramos indicar algo que consideremos relevante para informar sobre el error tenemos este apartado para, por ejemplo, mostrar una captura del error que estamos teniendo.
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
 
